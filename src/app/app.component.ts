@@ -7,4 +7,9 @@ import { Component } from '@angular/core';
 })
 export class AppComponent {
   title = 'directives';
+  // onsearch(eve : Event){
+  //   // let val = (eve.target as HTMLInputElement).value.toLowerCase();
+  //   // (eve.target as HTMLInputElement).value = val
+  //   // console.log(val);
+  // }
 }
